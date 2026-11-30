@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tinytalesworld.github.io/sitemap.xml
